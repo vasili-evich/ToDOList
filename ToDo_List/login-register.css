@@ -1,0 +1,225 @@
+/* Общие стили для всех устройств */
+body {
+  overflow-x: hidden;
+  overflow-y: hidden;
+  font-family: "Arial", "Verdana", sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+}
+
+/* Цвет ссылок */
+a:link {
+  color: #b832c9;
+}
+a:visited {
+  color: #c06de9;
+}
+
+/* Фиолетовый полукруг на фоне */
+.circle,
+.circleRegistration {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 700px;
+  background: linear-gradient(135deg, #bc6e95 0%, #7e479b 50%, #592f9c 100%);
+  border-radius: 0 0 50% 50% / 0 0 100% 100%;
+}
+
+/* Блок для регистрации */
+.registartionRegister,
+.registartionLogin {
+  position: relative;
+  background-color: #181818;
+  border-radius: 30px;
+  padding: 20px;
+  margin: 0 auto;
+  width: 90%;
+  max-width: 500px;
+  top: 130px;
+}
+
+/* Заголовок "Registration" */
+#loginText {
+  color: rgb(241, 208, 252);
+  display: flex;
+  justify-content: center;
+  transform: scale(1.5);
+  margin-top: 10px;
+}
+
+/* Поля для ввода логина и пароля */
+.login,
+.password,
+.returnPassword {
+  display: flex;
+  justify-content: center;
+  transform: scale(0.9);
+  margin-bottom: 10px;
+}
+
+#textLogin,
+#textPassword {
+  font-size: 20px;
+  color: rgb(241, 208, 252);
+}
+
+.enterLogin,
+.enterPassword,
+.enterLoginRegister,
+.enterPasswordRegister,
+.enterReturnPassword {
+  width: 100%;
+  height: 50px;
+  padding: 0 20px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  font-size: 20px;
+  background-color: #fff;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Эффект при фокусировке */
+.enterLogin:focus,
+.enterPassword:focus,
+.enterLoginRegister:focus,
+.enterPasswordRegister:focus,
+.enterReturnPassword:focus {
+  outline: none;
+  border-color: #bc52be;
+  box-shadow: 0 0 0 3px rgba(188, 82, 190, 0.2);
+}
+
+/* Кнопка регистрации */
+.buttonSignIn {
+  display: flex;
+  justify-content: center;
+  transform: scale(1.4);
+  margin-top: 10px;
+}
+
+.buttonSignIn button {
+  border-radius: 30px;
+  border: none;
+  padding: 5px 12px;
+  background-color: rgb(174, 43, 179);
+  color: rgb(241, 208, 252);
+  font-size: 16px;
+}
+
+.buttonSignIn button:hover {
+  background-color: #c06de9;
+}
+
+/* Кнопка перехода на страницу входа */
+.buttonRegistration {
+  display: flex;
+  justify-content: center;
+  transform: scale(1.2);
+  margin-top: 10px;
+  color: rgb(241, 208, 252);
+}
+
+/* Бегущая строка */
+.runningLine {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  background-color: transparent;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+
+.runningText {
+  display: inline-block;
+  font-size: clamp(1rem, 0.8rem + 1vw, 1.5rem);
+  line-height: 1.5;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: inherit;
+  animation: running-animation 40s linear infinite;
+  padding-left: 100%;
+}
+
+.runningText span {
+  margin-left: 20px;
+}
+
+@keyframes running-animation {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+
+/* Адаптивные стили для мобильных устройств */
+@media (max-width: 768px) {
+  .registartionRegister,
+  .registartionLogin {
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+    top: 50px;
+  }
+
+  #loginText {
+    transform: scale(1.2);
+  }
+
+  .login,
+  .password,
+  .returnPassword {
+    transform: scale(0.8);
+  }
+
+  .buttonSignIn {
+    transform: scale(1.2);
+  }
+
+  .buttonRegistration {
+    transform: scale(1.1);
+  }
+}
+
+/* Адаптивные стили для очень маленьких экранов */
+@media (max-width: 480px) {
+  .registartionRegister,
+  .registartionLogin {
+    width: 98%;
+    top: 30px;
+  }
+
+  #loginText {
+    transform: scale(1);
+  }
+
+  .login,
+  .password,
+  .returnPassword {
+    transform: scale(0.7);
+  }
+
+  .buttonSignIn {
+    transform: scale(1);
+  }
+
+  .buttonRegistration {
+    transform: scale(1);
+  }
+
+  .enterLogin,
+  .enterPassword,
+  .enterLoginRegister,
+  .enterPasswordRegister,
+  .enterReturnPassword {
+    font-size: 16px;
+    height: 40px;
+  }
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My goals</title>
+    <link rel="stylesheet" href="ToDoList.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="adminPanel">
+      <button class="menuButton" id="myTasksButton">My tasks</button>
+      <button class="menuButton" id="completedTasksButton">
+        Completed tasks
+      </button>
+      <button class="menuButton" id="DeleteButton">Delete tasks</button>
+      <a href="login.html"
+        ><button class="menuButton" id="exit">Exit</button></a
+      >
+    </div>
+
+    <!-- Модальное окно для "My tasks" -->
+    <div id="myTasksModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>My Tasks</h2>
+        <div class="task-input">
+          <input type="text" id="newTaskInput" placeholder="Enter task..." />
+          <input type="date" id="newTaskDate" />
+          <button id="addTaskButton">Add Task</button>
+        </div>
+        <ul id="taskList"></ul>
+      </div>
+    </div>
+
+    <!-- Модальное окно для "Completed tasks" -->
+    <div id="completedTasksModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Completed Tasks</h2>
+        <ul id="completedTaskList"></ul>
+      </div>
+    </div>
+  </body>
+</html>
